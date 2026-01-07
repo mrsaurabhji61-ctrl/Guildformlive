@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guild Entry Form</title>
+<style>
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0a0a0a;
+  overflow: hidden;
+}
+
+/* Top small text */
+.top-text {
+  position: absolute;
+  top: 10px;
+  font-size: 0.9rem;
+  color: #fff;
+  opacity: 0.6;
+  letter-spacing: 1px;
+}
+
+/* Glow card */
+.card {
+  background: #111;
+  padding: 40px 30px;
+  border-radius: 20px;
+  border: 4px solid;
+  border-image: linear-gradient(45deg, #ff00ff, #8000ff, #00cfff) 1;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 25px #ff00ff, 0 0 50px #00cfff, 0 0 35px #8000ff;
+  position: relative;
+}
+
+/* Gradient heading */
+.card h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff00ff, #8000ff, #00cfff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+}
+
+/* Paragraph */
+.card p {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+/* Glow Button */
+button {
+  background: linear-gradient(90deg, #ff00ff, #8000ff, #00cfff);
+  border: none;
+  padding: 15px 35px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 0 0 25px #ff00ff, 0 0 50px #00cfff, 0 0 35px #8000ff;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px #ff00ff, 0 0 80px #00cfff, 0 0 60px #8000ff;
+}
+
+/* Optional moving particles */
+.particles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0; left: 0;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+  animation: move 20s linear infinite;
+}
+
+@keyframes move {
+  0% { transform: translateY(0) translateX(0); }
+  100% { transform: translateY(-1200px) translateX(500px); }
+}
+</style>
+</head>
+<body>
+
+<div class="top-text">designed by scorpion</div>
+
+<div class="particles">
+  <div class="circle" style="width:15px;height:15px;left:10%;animation-duration:18s;"></div>
+  <div class="circle" style="width:20px;height:20px;left:30%;animation-duration:25s;"></div>
+  <div class="circle" style="width:12px;height:12px;left:50%;animation-duration:20s;"></div>
+  <div class="circle" style="width:25px;height:25px;left:70%;animation-duration:28s;"></div>
+  <div class="circle" style="width:18px;height:18px;left:85%;animation-duration:22s;"></div>
+</div>
+
+<div class="card">
+  <h2>GUILD ENTRY FORM</h2>
+  <p>Official Guild Recruitment<br>Mobile Users Only</p>
+  <button onclick="window.location.href='https://docs.google.com/forms/d/e/1FAIpQLSdaebzxLlWnOT405xZQs2LvBqv0Kj-Yb1PFyMXEwpt1o--5Cg/viewform?usp=dialog'">
+    APPLY NOW
+  </button>
+</div>
+
+</body>
+</html>
